@@ -1,0 +1,33 @@
+{
+  "name": "microsoft-ads-optimizer-skills",
+  "displayName": "Microsoft Ads Optimizer - Automations.app",
+  "version": "1.0.0",
+  "description": "Audit Microsoft Advertising (Bing Ads) campaigns, find search-term waste, validate UET and conversion tracking, and draft PPC improvements for Search, Shopping, and Performance Max. Includes 11 read-only agent skills.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Microsoft Advertising",
+    "Microsoft Ads",
+    "Bing Ads",
+    "Microsoft Ads Optimizer",
+    "Bing Ads audit",
+    "PPC optimization",
+    "search terms",
+    "negative keywords",
+    "UET",
+    "conversion tracking",
+    "Performance Max",
+    "Microsoft Merchant Center",
+    "Shopping ads",
+    "Google Ads import",
+    "CPA",
+    "ROAS",
+    "Automations.app"
+  ]
+}

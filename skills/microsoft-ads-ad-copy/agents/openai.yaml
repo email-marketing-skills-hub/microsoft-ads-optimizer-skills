@@ -1,0 +1,3 @@
+interface:
+  display_name: "Microsoft Ads copy and landing-page review"
+  default_prompt: "Use $microsoft-ads-ad-copy for my Microsoft Advertising account. Return an evidence-backed, read-only review."

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Google Ads import to Microsoft Ads review"
+  default_prompt: "Use $microsoft-ads-google-import for my Microsoft Advertising account. Return an evidence-backed, read-only review."
