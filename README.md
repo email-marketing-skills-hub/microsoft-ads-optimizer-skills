@@ -6,6 +6,8 @@
 
 Audit **Microsoft Advertising (formerly Bing Ads)** from exports, user-provided screenshots, or authorized read-only reports. Find search-term waste, review PPC budgets and bidding, troubleshoot UET conversion tracking, draft responsive search ads, and prioritize work across Search, Shopping, Audience and Performance Max.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 ## Try it
 
 > Compare my last two complete weeks of Microsoft Ads. Separate Bing search and partner traffic where reporting supports it, validate whether the rise in qualified CPA is real, and give me three actions. Don't change my account.
